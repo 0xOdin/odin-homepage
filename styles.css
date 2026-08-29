@@ -12,27 +12,50 @@ ul {
     list-style-type: none;
 }
 
+h2 {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 40%;
+    height: 4px;
+    background-color: #2458B8;
+    margin: 10px auto;
+}
+
+a {
+    text-decoration: none;
+}
+
 body {
     font-family: "Merryweather", sans-serif;
     box-sizing: border-box;
+    background-color: #FAF9F7;
 }
 
 main {
     display: flex;
     flex-direction: column;
+    position: relative;
 }
 
 .wrapper {
     padding: 20px 40px;
 }
 
-hr {
+.background-style {
+    width: 60%;
+    aspect-ratio: 1 / 1.25;
+    height: auto;
+    z-index: 0;
+    position: absolute;
+    clip-path: polygon(0 0, 100% 0%, 78% 78%, 0% 100%);
     background-color: #2458B8;
-    height: 4px;
-    width: 100px;
-    border: none;
-    margin: 10px auto;
 }
+
 
 /* About Me */
 
@@ -49,6 +72,14 @@ hr {
     aspect-ratio: 1 / 1;
     border: 1px solid black;
     border-radius: 16px;
+    position: relative;
+}
+
+.img-container h1 {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 2.5rem
 }
 
 .icons-container {
@@ -58,18 +89,17 @@ hr {
     gap: 30px;
 }
 
-.content-container {
-    border: 1px solid black;
-}
-
 
 .about-me h2 {
     text-align: center;
-
+    color: #101A26;
+    font-size: 2rem;
 }
 
 .about-me p {
     margin-bottom: 16px;
+    color: #666B73;
+    font-size: 1.1rem;
 }
 
 .icons {
@@ -81,6 +111,8 @@ hr {
 
 .my-work h2 {
     text-align: center;
+    color: #101A26;
+    font-size: 2rem;
 }
 
 .card-container {
@@ -92,12 +124,14 @@ hr {
 .card {
     display: grid;
     grid-template-rows: 1fr 1fr;
-    border: 1px solid black;
+    /* border: 1px solid black; */
     border-radius: 16px;
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
 }
 
 .card-content {
-    padding: 10px;
+    padding: 20px;
 }
 
  li a {
@@ -107,10 +141,31 @@ hr {
     margin-bottom: 10px;
  }
 
+ .card a {
+    color: #101A26;
+    font-size: 1.3rem;
+ }
+
+ .card p {
+    color: #666B73;
+    font-size: 1.1rem;
+ }
+
 /* Contact */
+
+footer {
+    background-color: #101A26;
+}
 
 footer h2 {
     text-align: center;
+    color: #F5F3EF;
+    font-size: 2rem;
+}
+
+footer p {
+    color: #D5D9DE;
+    font-size: 1.1rem;
 }
 
 address {
@@ -118,6 +173,11 @@ address {
     flex-direction: column;
     gap: 10px;
     margin-bottom: 16px;
+    color: #F5F3EF;
+}
+
+address a {
+    color: #F5F3EF;
 }
 
 .icon-line {
@@ -127,11 +187,17 @@ address {
 }
 
 .addr-icon {
-    width: 20px;
-    height: 20px;
-    border: 1px solid black;
+    width: 26px;
+    height: 26px;
+    /* border: 1px solid black; */
 }
 
 .contact-text-container p {
     margin-bottom: 16px;
+}
+
+footer .icons {
+    background-color: #F5F3EF;
+    padding: 4px;
+    border-radius: 6px;
 }
