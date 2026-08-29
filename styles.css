@@ -106,3 +106,32 @@ hr {
     align-items: center;
     margin-bottom: 10px;
  }
+
+/* Contact */
+
+footer h2 {
+    text-align: center;
+}
+
+address {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.icon-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.addr-icon {
+    width: 20px;
+    height: 20px;
+    border: 1px solid black;
+}
+
+.contact-text-container p {
+    margin-bottom: 16px;
+}
