@@ -1,3 +1,12 @@
+:root {
+    --heading-color-light: #FFFFFF;
+    --heading-color-dark: #101A26;
+    --main-para-color: #666B73;
+    --footer-address-color: #F5F3EF;
+    --footer-para-color: #D5D9DE;
+    --accent-color: #2458B8;
+}
+
 h1,
 h2,
 h3,
@@ -10,20 +19,6 @@ ul {
 
 ul {
     list-style-type: none;
-}
-
-h2 {
-    width: fit-content;
-    margin: 0 auto;
-}
-
-h2::after {
-    content: "";
-    display: block;
-    width: 40%;
-    height: 4px;
-    background-color: #2458B8;
-    margin: 10px auto;
 }
 
 a {
@@ -49,13 +44,25 @@ main {
 .background-style {
     width: 60%;
     aspect-ratio: 1 / 1.25;
-    height: auto;
     z-index: 0;
     position: absolute;
     clip-path: polygon(0 0, 100% 0%, 78% 78%, 0% 100%);
-    background-color: #2458B8;
+    background-color: var(--accent-color);
 }
 
+h2 {
+    width: fit-content;
+    margin: 0 auto;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 40%;
+    height: 4px;
+    margin: 10px auto;
+    background-color: var(--accent-color);
+}
 
 /* About Me */
 
@@ -79,7 +86,7 @@ main {
     position: absolute;
     bottom: 20px;
     left: 20px;
-    font-size: 2.5rem
+    color: var(--heading-color-light);
 }
 
 .icons-container {
@@ -92,14 +99,12 @@ main {
 
 .about-me h2 {
     text-align: center;
-    color: #101A26;
-    font-size: 2rem;
+    color: var(--heading-color-dark);
 }
 
 .about-me p {
     margin-bottom: 16px;
-    color: #666B73;
-    font-size: 1.1rem;
+    color: var(--main-para-color);
 }
 
 .icons {
@@ -111,8 +116,7 @@ main {
 
 .my-work h2 {
     text-align: center;
-    color: #101A26;
-    font-size: 2rem;
+    color: var(--heading-color-dark);
 }
 
 .card-container {
@@ -124,7 +128,6 @@ main {
 .card {
     display: grid;
     grid-template-rows: 1fr 1fr;
-    /* border: 1px solid black; */
     border-radius: 16px;
     background-color: #FFFFFF;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
@@ -142,30 +145,26 @@ main {
  }
 
  .card a {
-    color: #101A26;
-    font-size: 1.3rem;
+    color: var(--heading-color-dark);
  }
 
  .card p {
-    color: #666B73;
-    font-size: 1.1rem;
+    color: var(--main-para-color);
  }
 
 /* Contact */
 
 footer {
-    background-color: #101A26;
+    background-color: var(--heading-color-dark);
 }
 
 footer h2 {
     text-align: center;
-    color: #F5F3EF;
-    font-size: 2rem;
+    color: var(--footer-address-color);
 }
 
 footer p {
-    color: #D5D9DE;
-    font-size: 1.1rem;
+    color: var(--footer-para-color);
 }
 
 address {
@@ -173,11 +172,11 @@ address {
     flex-direction: column;
     gap: 10px;
     margin-bottom: 16px;
-    color: #F5F3EF;
+    color: var(--footer-address-color);
 }
 
 address a {
-    color: #F5F3EF;
+    color: var(--footer-address-color);
 }
 
 .icon-line {
@@ -189,7 +188,6 @@ address a {
 .addr-icon {
     width: 26px;
     height: 26px;
-    /* border: 1px solid black; */
 }
 
 .contact-text-container p {
@@ -197,7 +195,29 @@ address a {
 }
 
 footer .icons {
-    background-color: #F5F3EF;
     padding: 4px;
     border-radius: 6px;
+    background-color: var(--footer-address-color);
+}
+
+/* Font Size and Weight */
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1.1rem;
+    font-weight: 400;
 }
