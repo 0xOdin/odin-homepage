@@ -2,9 +2,14 @@ h1,
 h2,
 h3,
 p,
-body {
+body,
+ul {
     margin: 0;
     padding: 0;
+}
+
+ul {
+    list-style-type: none;
 }
 
 body {
@@ -71,3 +76,33 @@ hr {
     width: 30px;
     height: 30px;
 }
+
+/* My Work */
+
+.my-work h2 {
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    border: 1px solid black;
+    border-radius: 16px;
+}
+
+.card-content {
+    padding: 10px;
+}
+
+ li a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+ }
