@@ -43,6 +43,8 @@ main {
 
 .wrapper {
     padding: 40px;
+    /* max-width: 1200px;
+    margin: 0 auto; */
 }
 
 .background-style {
@@ -356,11 +358,11 @@ p {
         display: flex;
         flex-direction: column;
         gap: 20px;
-        width: 50%;
+        flex: 1;
     }
 
     .contact-img-container {
-        max-width: 550px;
+        max-width: 50%;
     }
 
     .contact-img {
@@ -383,5 +385,45 @@ p {
 
     p {
     font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .background-style {
+        width: 35%;
+        clip-path: polygon(0 0, 100% 0%, 80% 70%, 0% 80%);
+    }
+
+    .background-style-footer {
+        width: 25%;
+        clip-path: polygon(30% 20%, 100% 0%, 100% 100%, 0% 100%);
+    }
+
+    .img-container {
+        width: 40%;
+    }
+
+    .contact-img-container {
+        width: 40%;
+    }
+
+    .wrapper {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Font Size */
+    h1 {
+    font-size: 3rem;
+    
+    }
+
+    h2 {
+    font-size: 2rem;
     }
 }
