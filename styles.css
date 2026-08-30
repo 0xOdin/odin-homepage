@@ -356,7 +356,7 @@ p {
         display: flex;
         flex-direction: column;
         gap: 20px;
-        width: 70%;
+        width: 50%;
     }
 
     .contact-img-container {
