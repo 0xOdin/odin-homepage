@@ -32,7 +32,7 @@ a {
 body {
     font-family: "Merryweather", sans-serif;
     box-sizing: border-box;
-    background-color: #FAF9F7;
+    background-color: #EFE8DA;
 }
 
 main {
@@ -160,7 +160,7 @@ h2::after {
     display: grid;
     grid-template-rows: auto 1fr;
     border-radius: 16px;
-    background-color: #FFFFFF;
+    background-color: #FFFEFB;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
     transition: transform 200ms ease-in-out;
     position: relative;
@@ -312,7 +312,7 @@ p {
     .about-me {
         display: flex;
         flex-direction: row;
-        align-items: flex-end;
+        align-items: center;
         justify-content: center;
         gap: 50px;
     }
