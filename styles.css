@@ -427,3 +427,10 @@ p {
     font-size: 2rem;
     }
 }
+
+@media (min-width: 1600px) {
+    .background-style {
+        width: 35%;
+        clip-path: polygon(0 0, 100% 0%, 80% 50%, 0% 60%);
+    }
+}
